@@ -6,6 +6,17 @@ A project is a unit to
 
 First, you make a project directory and make it a project.
 
+## Structure
+<pre>
+$USER_HOME/
+  +.aergo_modules/
+
+$PROJECT_HOME/
+  | + xxxx/
+  + aergo.json
+</pre>
+
+
 ## Command
 
 ```
