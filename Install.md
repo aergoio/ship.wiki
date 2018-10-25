@@ -9,6 +9,10 @@ You can choose and unarchieve .zip or .tar.gz
 
 ```
 $ clone https://github.com/aergoio/ship.git
+```
 
+* You can build using build.sh.
+
+```
 $ build.sh clean deps npm assemble
 ```
