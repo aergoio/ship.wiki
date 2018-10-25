@@ -7,5 +7,5 @@
   * [Test a project](https://github.com/aergoio/ship/wiki/Test-a-project)
   * [Publish as package](https://github.com/aergoio/ship/wiki/Publish-as-package)
   * [WebUI](https://github.com/aergoio/ship/wiki/Web-UI)
-* [Trouble shoot]
+* [Trouble shoot](https://github.com/aergoio/ship/wiki/Trouble-shoot)
   * [JDK9+](https://github.com/aergoio/ship/wiki/JDK9)
