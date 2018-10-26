@@ -1,5 +1,5 @@
 * [Home](https://github.com/aergoio/ship/wiki/Home)
-* Getting started
+* [Getting started](https://github.com/aergoio/ship/wiki/Getting-started)
   * [Install](https://github.com/aergoio/ship/wiki/Install)
   * [Create a project](https://github.com/aergoio/ship/wiki/Create-a-project)
   * [Build a project](https://github.com/aergoio/ship/wiki/Build-a-project)
